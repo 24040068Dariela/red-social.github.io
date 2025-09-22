@@ -1,0 +1,73 @@
+body{
+    font-family:sans-serif;
+    background-color: #1c1c1d;
+}
+
+#container{
+    width: 70%;
+    margin: 0px auto;
+    color: #b8bbbe
+}
+
+header{
+    background-color: #292a2b;
+    height: 50px;
+    line-height: 50px;
+    border-radius: 10px;
+}
+
+nav{
+    background-color: #292a2b;
+    height: 100px;
+    line-height: 100px;
+    border-radius: 20px;
+}
+
+nav ul li {
+    float:left ;
+    list-style: none;
+    margin: 10px;
+}
+
+.clearfix{
+    clear:both;
+}
+
+#content{
+    float:left;
+    width: 80%;
+}
+
+aside{
+    float:left;
+    width: 20%;
+}
+
+.article{
+    margin-top: 10px;
+    margin-bottom: 10px;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 10px;
+}
+
+.icon{
+    width: 20px ;
+    height: 20px;
+}
+
+.perfil{
+    width:30px ;
+    height: 30px;
+}
+
+
+aside h3 a { 
+    text-decoration: none; 
+}
+
+.navegador{
+    width: 50px ;
+    height: 50px;
+}
+
+
